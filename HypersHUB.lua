@@ -23,6 +23,12 @@ ScriptHub:AddButton("Backrooms Company", function()
     game.StarterGui:SetCore("SendNotification", {Title = "Loaded", Text = "Backrooms Company", Duration = 2,})
 end)
 
+ScriptHub:AddButton("Aisles of The Locust", function()
+    game.StarterGui:SetCore("SendNotification", {Title = "Loading", Text = "Aisles of The Locust", Duration = 2,})
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/hiperpowe/Source-codes-for-Roblox-Scripts/refs/heads/main/Aisles%20of%20The%20Locust.lua"))()
+    game.StarterGui:SetCore("SendNotification", {Title = "Loaded", Text = "Aisles of The Locust", Duration = 2,})
+end)
+
 ScriptHub:AddButton("Infamy", function()
     game.StarterGui:SetCore("SendNotification", {Title = "Loading", Text = "INFAMY", Duration = 2,})
     loadstring(game:HttpGet("https://raw.githubusercontent.com/hiperpowe/Source-codes-for-Roblox-Scripts/refs/heads/main/INFAMY.lua"))()
